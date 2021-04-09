@@ -1,0 +1,3 @@
+06APR2021 Concept
+08APR2021 Projekt Start´s
+09APR2021 ENCODING Start
